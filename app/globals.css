@@ -1,0 +1,5 @@
+/*
+ * Intentionally empty. All styling comes from the original Webflow stylesheet
+ * loaded in layout.tsx. We do NOT apply any reset/normalize here, because any
+ * global rule would alter the pixel-exact Webflow rendering.
+ */
